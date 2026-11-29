@@ -17,7 +17,7 @@
 
 *What is DQ_Delivery and what business problem does the data platform solve? Who uses the Operations Dashboard and what decisions does it support?*
 
-[Your answer]
+DQ_Delivery is the project which is used by business in order to solve a single view of delivery performance, revenue, fleet capacity issue. This solution serves to leadership and helps to monitor the main decision areas related to the delivery, commercial and personnel performance.   
 
 ### 1.2 Data Sources in Scope
 
@@ -33,13 +33,32 @@
 
 *Who would realistically be on a team running this kind of pipeline (even if some roles are hypothetical for this training project)? What is the DQE specifically responsible for here — and what is explicitly NOT the DQE's job?*
 
-[Your answer]
+My vision of the team running the project:
+- Data owner
+- Data Engineer
+- Analytics
+- DQE
+- Operatins Lead
+- Finance lead
+
+The DQEs are responsible for:
+- Quarantine policy
+- Data quality issue flagging
+- Data quality issue fix priority
+- Dashboard acceptance sign-off
+
+And Not responsible for:
+- Source systems contracts
+- Standartization rules
+- Analytics layer
+- API layer
+- Production fix implementation
 
 ### 1.4 Definition of "Done"
 
 *What does "this project's data quality work is done" mean? Be specific — not "all bugs fixed," but a real, testable definition for a DQE engagement.*
 
-[Your answer]
+According to the sign-off checklist, the definition of done from the DQE perspective is considered met when all DQE tests have been all successfully passed across all three sections.
 
 ---
 
