@@ -17,8 +17,8 @@
 
 *What is DQ_Delivery and what business problem does the data platform solve? Who uses the Operations Dashboard and what decisions does it support?*
 
-RutaRapida is a Spanish courier company with a network of 80 riders handling around 3000 orders for 1000 customers. As the company expanded across multiple hubs, relying on manual spreadsheets and random operational systems checks slow ed down processes and caused the spot delays, revenue leaks, staffing gaps.
-DQ_Delivery is an operational analytics dashboard built for RutaRapida to give the leadership visibility across the core areas:
+RutaRapida is a Spanish courier company with a network of 80 riders handling around 3000 orders for 1000 customers. As the company expanded across multiple hubs, relying on manual spreadsheets and random operational systems checks slowed down processes and caused the spot delays, revenue leaks, staffing gaps.
+DQ_Delivery is an operational analytics dashboard built for RutaRapida to give the Operations Lead and Finance Lead visibility across the core areas:
 - Service quality: identifying where late deliveries and SLA breaches happen so the the team can fix these bottlenecks before the customer satisfaction drops;
 - Commercial performance: understanding how much revenue the company actually keeps after accounting for order cancellation and refunds;
 - Resource planning: balancing the 80-rider fleet across different hubs and peak order periods so the company avoids both courier shortage during high-demand hours and idle capacity during low periods.
@@ -62,7 +62,7 @@ And Not responsible for:
 
 *What does "this project's data quality work is done" mean? Be specific — not "all bugs fixed," but a real, testable definition for a DQE engagement.*
 
-Data quality work is considered Done when the dashboard numbers are trustworthy enough for business leaders to act on them, confirmed by full cross-team sign-off. The following conditions must be true across all three sections before business decisions can be made:
+Data quality work is considered Done when the dashboard numbers are trustworthy enough for the Operations Lead and Finance Lead to act on them, confirmed by full cross-team sign-off. The following conditions must be true across all three sections before business decisions can be made:
 - Delivery Performance (for Operations Lead decisions): on-time delivery rates must align between order snapshots and actual delivery history, cancelled order count must match the order management system without data loss from joins, KPI cards must show valid period-over-period comparisons.
 - Revenue (for Finance Lead): total revenue and refund rates must match official payment system and finance records, duplicate source payments must be handled so net revenue is never inflated, week-over-week or month-over-month trends must compare against true prior calendar periods.
 - Resource Load (for Operations Lead): the share of unassigned orders must reflect actual unassigned orders in the system, average workload per courier must remain consistent with overall order volume changes, top courier regions must reflect actual courier productivity rankings.
@@ -70,7 +70,7 @@ Data quality work is considered Done when the dashboard numbers are trustworthy 
 Sign-off requirement:
 - DQE confirms all quality tests pass.
 - Analytics Engineer confirms the calculation logic is valid.
-- Business Owners (Operations Lead for Delivery and Resoiurce Load, Finance Lead for Revenue) provide final sign-off.
+- Business Owners (Operations Lead for Delivery and Resource Load, Finance Lead for Revenue) provide final sign-off.
 ---
 
 ## 2. Acronyms & Definitions
