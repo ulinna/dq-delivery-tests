@@ -30,9 +30,9 @@ DQ_Delivery is an operational analytics dashboard built for RutaRapida to give t
 
 | Source System | Format | Provides |
 |---|---|---|
-| CRM | | |
-| OMS | | |
-| PMS | | |
+| CRM |   CSV  | Customer profiles, delivery addresses|
+| OMS |  JSON  | End-to-end order lifecycle data, order line items, status change history, product catalog, courier assignments|
+| PMS | Parquet| Financial transaction records, including customer payments, payments processors, payment statuses, refunds|
 
 ### 1.3 Project Team & DQE Responsibilities
 
@@ -81,7 +81,10 @@ Sign-off requirement:
 |---|---|
 | DQE | Data Quality Engineer |
 | STM | Source-to-Target Mapping |
-| | |
+| CRM | Customer Relationship Management|
+| OMS | Order Management System |
+| PMS | Payment Management System |
+| Total Revenue| SUM(amount) where payment_status = 'completed', filtered by payments.created_at. Includes completed payments from cancelled orders (which are tracked separately under Cancelled Revenue Lost). |
 
 ---
 
